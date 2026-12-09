@@ -1,0 +1,35 @@
+{
+  "started_at": "2026-12-08T20:22:05",
+  "batches": [],
+  "records": [
+    {
+      "id": 1,
+      "timestamp": "2026-12-08T20:22:05",
+      "image": "spot_clear_01.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "threshold_pair": [
+        100,
+        200
+      ],
+      "metrics": {
+        "foreground_ratio": 0.1041412353515625,
+        "edge_density": 0.005279541015625,
+        "asymmetry": 0.033846153846153845,
+        "border_irregularity": 0.1791838699632784
+      },
+      "result": {
+        "label": 0,
+        "label_name": "Clear / Normal Framing",
+        "probability": 0.42229636157153577,
+        "recapture": false
+      },
+      "tags": [
+        "clear-framing"
+      ],
+      "batch_id": null
+    }
+  ]
+}

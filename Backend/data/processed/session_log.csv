@@ -1,0 +1,2 @@
+id,image,width,height,foreground_ratio,edge_density,asymmetry,border_irregularity,probability,label_name,tags
+1,spot_clear_01.png,256,256,0.1041,0.0053,0.0338,0.1792,0.4223,Clear / Normal Framing,clear-framing
